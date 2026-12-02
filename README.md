@@ -51,4 +51,4 @@ would not have dropped out, and the model uses only 4 features.
 pip install pandas numpy scikit-learn
 python dropout_prediction.py
 ```
-Place `studentInfo.csv` in the same folder as the script.
+
