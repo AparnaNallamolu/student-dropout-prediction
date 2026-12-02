@@ -26,15 +26,21 @@ About 31% of students withdrew (target: `dropout = 1`).
 | Logistic Regression | 0.70 | 0.63 | 0.12 |
 | Logistic Regression (balanced) | 0.63 | 0.43 | 0.56 |
 
-I recommend the balanced model because [WRITE HERE: why recall matters more
-than precision for this problem, in one sentence].
+I recommend the balanced model because a missed dropout means a student
+gets no support and leaves, while a false alarm only costs an advisor one
+extra check-in.
 
-Weakness: [WRITE HERE: one honest weakness of these results].
+Weakness: precision is only 0.43, so more than half of the flagged students
+would not have dropped out, and the model uses only 4 features.
 
 ## Improvements
-- [WRITE HERE: improvement 1]
-- [WRITE HERE: improvement 2]
-- [WRITE HERE: improvement 3]
+- Add more features such as `age_band`, `gender`, `region`, `disability`
+  and `highest_education`.
+- Try stronger models, such as Random Forest and Gradient Boosting, and tune
+  the decision threshold to trade precision for recall.
+- Split the data by `id_student`, because the same student can appear in
+  both train and test, and add learning-platform activity data from the
+  other OULAD files.
 
 ## How to run
 ```bash
