@@ -6,9 +6,13 @@ Advisors can only help students they know are at risk. This project
 predicts which students will withdraw so that advisors can reach out early.
 
 ## Data
-OULAD `studentInfo.csv` (Open University Learning Analytics Dataset):
+Open University Learning Analytics Dataset (OULAD), file `studentInfo.csv`:
 32,593 rows, one row per student per module presentation.
 About 31% of students withdrew (target: `dropout = 1`).
+
+Source: [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/349/open+university+learning+analytics+dataset)
+(CC BY 4.0). Download the zip, extract `studentInfo.csv`, and place it
+in the same folder as the script.
 
 ## Approach
 1. Cleaned `imd_band` (fixed the "10-20" and "?" labels).
